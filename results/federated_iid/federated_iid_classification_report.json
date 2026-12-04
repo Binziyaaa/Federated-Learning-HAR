@@ -1,0 +1,51 @@
+{
+  "WALKING": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 258.0
+  },
+  "WALKING_UPSTAIRS": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 232.0
+  },
+  "WALKING_DOWNSTAIRS": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 211.0
+  },
+  "SITTING": {
+    "precision": 0.8262295081967214,
+    "recall": 0.9473684210526315,
+    "f1-score": 0.882661996497373,
+    "support": 266.0
+  },
+  "STANDING": {
+    "precision": 0.9433198380566802,
+    "recall": 0.8146853146853147,
+    "f1-score": 0.874296435272045,
+    "support": 286.0
+  },
+  "LAYING": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 292.0
+  },
+  "accuracy": 0.9566343042071197,
+  "macro avg": {
+    "precision": 0.9615915577089003,
+    "recall": 0.9603422892896577,
+    "f1-score": 0.9594930719615697,
+    "support": 1545.0
+  },
+  "weighted avg": {
+    "precision": 0.9595899824365944,
+    "recall": 0.9566343042071197,
+    "f1-score": 0.9565287194537904,
+    "support": 1545.0
+  }
+}
