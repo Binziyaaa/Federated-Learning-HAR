@@ -1,7 +1,0 @@
-{
-  "epochs": 40,
-  "batch_size": 32,
-  "test_size": 0.2,
-  "val_size": 0.1,
-  "seed": 42
-}
