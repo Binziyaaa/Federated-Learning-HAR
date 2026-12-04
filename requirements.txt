@@ -1,0 +1,11 @@
+numpy
+pandas
+scikit-learn
+tensorflow-macos; sys_platform == 'darwin'
+tensorflow-metal; sys_platform == 'darwin'
+tensorflow; sys_platform != 'darwin'
+matplotlib
+seaborn
+flwr[simulation]
+streamlit
+plotly
